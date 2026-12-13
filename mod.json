@@ -1,0 +1,113 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091"
+	},
+	"id": "gleb.streamhud",
+	"name": "Stream Lane",
+	"version": "3.6.0",
+	"developer": "gleb",
+	"description": "Stream-proof click lane: reads a GDR2 macro and shows when to click on a ladder that OBS cannot capture.",
+	"settings": {
+		"macro-file": {
+			"type": "string",
+			"name": "Macro file",
+			"description": "Leave empty to auto-pick the macro of the level you play. Or type a file name, e.g. Amethyst.gdr2",
+			"default": ""
+		},
+		"lane-side": {
+			"type": "int",
+			"name": "Side",
+			"description": "0 - left edge, 1 - right edge",
+			"default": 0,
+			"min": 0,
+			"max": 1
+		},
+		"lane-width": {
+			"type": "int",
+			"name": "Lane width",
+			"description": "Pixels at 100 percent scale",
+			"default": 180,
+			"min": 60,
+			"max": 400
+		},
+		"lane-window": {
+			"type": "float",
+			"name": "Look-ahead seconds",
+			"description": "How many seconds before the click is shown on the lane",
+			"default": 2.0,
+			"min": 0.4,
+			"max": 6.0
+		},
+		"macro-color": {
+			"type": "string",
+			"name": "Colour player 1",
+			"description": "HEX, for example 7CFF9A",
+			"default": "7CFF9A"
+		},
+		"macro-color2": {
+			"type": "string",
+			"name": "Colour player 2",
+			"description": "HEX, for example FF63C9",
+			"default": "FF63C9"
+		},
+		"show-name": {
+			"type": "bool",
+			"name": "Show macro name",
+			"default": true
+		},
+		"background": {
+			"type": "bool",
+			"name": "Background plate",
+			"default": true
+		},
+		"borderless": {
+			"type": "bool",
+			"name": "Borderless fullscreen",
+			"description": "Stretches the game window to the monitor so the lane stays on top. Turn Fullscreen off in GD settings first",
+			"default": false
+		},
+		"hide-taskbar": {
+			"type": "bool",
+			"name": "Hide taskbar",
+			"description": "Hides the Windows taskbar while a level is running, so borderless fullscreen has no gap",
+			"default": true
+		},
+		"hide-globed": {
+			"type": "bool",
+			"name": "Hide Globed",
+			"default": true
+		},
+		"hide-runinfo": {
+			"type": "bool",
+			"name": "Hide RunInfo",
+			"default": true
+		},
+		"hide-gdh": {
+			"type": "bool",
+			"name": "Hide GDH",
+			"default": true
+		},
+		"hide-speedrun": {
+			"type": "bool",
+			"name": "Hide Speedrun Timer",
+			"default": true
+		},
+		"hide-status": {
+			"type": "bool",
+			"name": "Hide Status Monitor",
+			"default": true
+		},
+		"hide-ghosts": {
+			"type": "bool",
+			"name": "Hide Platformer Ghosts",
+			"default": true
+		},
+		"extra-ids": {
+			"type": "string",
+			"name": "Extra node IDs",
+			"description": "Comma separated; a trailing / hides the whole mod",
+			"default": ""
+		}
+	}
+}
